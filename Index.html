@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lorenz Portfolio — Layout 6 (Neon Cyber Theme)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .neon-text { text-shadow: 0 0 5px #00eaff, 0 0 10px #00eaff, 0 0 20px #00eaff; }
+    .neon-box { box-shadow: 0 0 10px #00eaff, 0 0 20px #00eaff inset; }
+  </style>
+</head>
+<body class="bg-black text-cyan-200 font-sans">
+
+  <!-- Header -->
+  <header class="bg-black/70 backdrop-blur sticky top-0 z-50 border-b border-cyan-500/40">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <h1 class="text-xl neon-text font-bold text-cyan-300">Lorenz Baadeon P.</h1>
+      <nav class="hidden md:flex gap-8 text-sm text-cyan-300">
+        <a href="#about" class="hover:text-white">About</a>
+        <a href="#skills" class="hover:text-white">Skills</a>
+        <a href="#projects" class="hover:text-white">Projects</a>
+        <a href="#contact" class="hover:text-white">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="py-28 relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-cyan-700/10 to-purple-700/10 animate-pulse"></div>
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-14 items-center relative z-10">
+
+      <div>
+        <h2 class="text-5xl font-extrabold neon-text text-cyan-300">Welcome to the Grid.</h2>
+        <p class="mt-4 text-cyan-200 text-lg leading-relaxed">
+          I'm Lorenz — a developer building futuristic, modern web experiences.
+          Based in <span class="text-white font-semibold">Barangay Balansay, Mamburao</span>.
+        </p>
+        <div class="mt-8 flex gap-4">
+          <a href="#projects" class="px-6 py-3 bg-cyan-600 hover:bg-cyan-500 text-black font-semibold rounded neon-box">Projects</a>
+          <a href="#contact" class="px-6 py-3 border border-cyan-500 rounded hover:bg-cyan-500/20">Contact</a>
+        </div>
+      </div>
+
+      <div class="flex justify-center md:justify-end">
+        <div class="w-60 h-60 rounded-full border-4 border-cyan-500 neon-box overflow-hidden">
+          <img src="hohohohohh.png" class="w-full h-full object-cover" />
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="max-w-6xl mx-auto px-6 py-20">
+    <h3 class="text-3xl font-bold neon-text text-cyan-300">About Me</h3>
+    <p class="mt-4 text-cyan-200 leading-relaxed text-md">
+      I specialize in futuristic UI designs and responsive interfaces. I enjoy blending
+      neon cyber aesthetics with clean, functional layouts to create unique user experiences.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="py-20 bg-black border-y border-cyan-600/40" id="skills">
+    <div class="max-w-6xl mx-auto px-6">
+      <h3 class="text-3xl font-bold neon-text text-cyan-300">Skills</h3>
+      <div class="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-5">
+        <div class="p-5 bg-black border border-cyan-500 rounded neon-box text-center">HTML</div>
+        <div class="p-5 bg-black border border-cyan-500 rounded neon-box text-center">CSS</div>
+        <div class="p-5 bg-black border border-cyan-500 rounded neon-box text-center">JavaScript</div>
+        <div class="p-5 bg-black border border-cyan-500 rounded neon-box text-center">Tailwind CSS</div>
+        <div class="p-5 bg-black border border-cyan-500 rounded neon-box text-center">Figma</div>
+        <div class="p-5 bg-black border border-cyan-500 rounded neon-box text-center">Adobe XD</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="max-w-6xl mx-auto px-6 py-20">
+    <h3 class="text-3xl font-bold neon-text text-cyan-300">Projects</h3>
+    <div class="mt-10 grid md:grid-cols-2 gap-8">
+
+      <div class="p-6 bg-black border border-cyan-600 rounded neon-box">
+        <h4 class="text-xl font-semibold text-cyan-300">Event Registration System</h4>
+        <p class="mt-2 text-cyan-200 text-sm">Futuristic Figma prototype with dashboard and attendee flows.</p>
+      </div>
+
+      <div class="p-6 bg-black border border-cyan-600 rounded neon-box">
+        <h4 class="text-xl font-semibold text-cyan-300">OMSC Election Candidates Page</h4>
+        <p class="mt-2 text-cyan-200 text-sm">Responsive UI with neon-style modal overlays.</p>
+      </div>
+
+      <div class="p-6 bg-black border border-cyan-600 rounded neon-box">
+        <h4 class="text-xl font-semibold text-cyan-300">Student Profile Overlay</h4>
+        <p class="mt-2 text-cyan-200 text-sm">Cyber UI modal for detailed student info.</p>
+      </div>
+
+      <div class="p-6 bg-black border border-cyan-600 rounded neon-box">
+        <h4 class="text-xl font-semibold text-cyan-300">Cyber Portfolio</h4>
+        <p class="mt-2 text-cyan-200 text-sm">A neon-glow themed personal portfolio.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-20 bg-black border-t border-cyan-600/40">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h3 class="text-3xl font-bold neon-text text-cyan-300">Contact Me</h3>
+      <p class="mt-3 text-cyan-200">Let’s collaborate on something futuristic.</p>
+
+      <div class="mt-6 text-sm text-cyan-300">
+        <p><strong>Email:</strong> lorenz@example.com</p>
+        <p class="mt-1"><strong>Location:</strong> Barangay Balansay, Mamburao, Occidental Mindoro</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-6 text-center text-cyan-500 text-sm border-t border-cyan-600/40">
+    © <span id="year"></span> Lorenz Baadeon P. — Cyber Edition
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
